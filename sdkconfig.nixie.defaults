@@ -1,0 +1,7 @@
+# Keep the fixed 24 KiB bootloader slot while retaining the Vibe Mode contract.
+CONFIG_BOOTLOADER_LOG_LEVEL_NONE=y
+CONFIG_BOOTLOADER_LOG_LEVEL=0
+# Allow 3 NTP servers (aliyun, tencent, pool.ntp.org) for fast reliable Wi-Fi time sync.
+CONFIG_LWIP_SNTP_MAX_SERVERS=3
+# Reserve room for recovery + pointer + time/worldline RPC handlers.
+CONFIG_ESP_IRIS_MAX_RPC_HANDLERS=16
